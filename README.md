@@ -94,6 +94,7 @@ pnpm dsh web
 
 - [open-design](https://github.com/nexu-io/open-design) ⭐86.1k — 开源 Claude Design 替代方案，把编码 Agent 变成设计引擎，支持 20+ CLI
 - [iPolloWork](https://github.com/Devin-AXIS/iPolloWork) — 下一代 AI 工作空间，集成 DSH 做子代理委派
+- [Agent for Research](https://github.com/ZakeryZhu/Agent-for-Research) — 在 Zotero 中用 DeepSeek Harness 作为 AI 科研助手，直接检索文献库、精读 PDF 并核查引用。
 - [mobius](https://github.com/nutshellai-tech/mobius) — 自进化开源 Agent OS
 - [OpenBiliClaw](https://github.com/whiteguo233/OpenBiliClaw) — 本地自进化内容发现 Agent，支持 B站 / 小红书 / 抖音 / YouTube / X / 知乎 / 微博
 
