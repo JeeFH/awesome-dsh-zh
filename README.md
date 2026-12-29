@@ -106,6 +106,7 @@ pnpm dsh web
 - [petdex](https://github.com/crafter-station/petdex) — 动画宠物画廊，跨 Codex / Claude Code / DSH 等多 Agent
 - [dsh-minigames](https://github.com/lhh010/dsh-minigames) — 侧边栏 18 款摸鱼小游戏
 - [dsh-ads](https://github.com/Nagi-ovo/dsh-ads) — 给 Web 界面加 2005 年中文网站风格侧栏广告（行为艺术，旁边甚至长出了一个专门屏蔽它的插件）
+- [DSH Explore](https://github.com/beacon-ai-labs/dsh-explore) — 想做小游戏却没想好怎么玩？在对话里找个例子，打开侧栏试试手感，再把想改的规则写进自己的提示词。
 
 ---
 
